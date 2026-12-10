@@ -11,5 +11,8 @@
         "type": "git",
         "url": "git+https://github.com/Stanton-Group-dev/stanton-theme.git"
     },
-    "license": "UNLICENSED"
+    "license": "UNLICENSED",
+    "scripts": {
+        "prepare": "git config core.hooksPath .githooks || exit 0"
+    }
 }
